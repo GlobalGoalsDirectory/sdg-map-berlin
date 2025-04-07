@@ -1,0 +1,15 @@
+{
+  "id": "cd931cba-e88f-4334-84d1-d1408c304d04",
+  "name": "App für fLotte - freie Lastenräder in Berlin nun auch digital ausleihen",
+  "cover_image_id": "platform/organizations/covers/ggghvxynhh0lbga68ouo",
+  "domain": "telling.eu",
+  "homepage": "https://telling.eu/de/home/flotte",
+  "description": "App für fLotte Bike Sharing\nService zum Teilen von Cargobike gewinnt Partner\n\nIm Rahmen eines Pro-Bono-Projekts mit der MaaS-Organisation fLotte unterstützt Telling Studio GmbH diese bei der Herausforderung der Digitalisierung. fLotte vermietet über 285 Lastenfahrräder in Berlin und Brandenburg an seine fast 24.000 Nutzer*innen und ist dabei auf 500 ehrenamtliche Mitarbeiter*innen angewiesen. Anhand einer Impact × Effort-Matrix hat Telling Studio sich schnell entschieden, den papierbasierten Leihprozess der Lastenräder zu digitalisieren.\n\nEine Webanwendung, die den papierlosen Verleih von fLotte ermöglicht und die internen Prozesse vereinfacht, wurde von Telling Studio konzipiert und in Zusammenarbeit mit Humain Labs umgesetzt. Das neue digitale System ist einfach zu implementieren, macht die Vermietung für alle Verleihpartner*innen mühelos und einfach zugänglich, nicht nur für Kund*innen, auch für Verleiher*innen!",
+  "street_address": "Fidicinstraße 28, 10965 Berlin, Deutschland",
+  "sdgs": [
+    3,
+    13,
+    15,
+    17
+  ]
+}

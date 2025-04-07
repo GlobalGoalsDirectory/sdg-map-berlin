@@ -1,9 +1,1291 @@
 [
   {
-    "id": 1,
-    "name": "Hello world",
-    "sdgs": [1, 2, 3],
-    "latitude": 37.7749,
-    "longitude": -122.4194
+    "id": "0158a039-0f4c-4c7d-a320-a617d9156ccf",
+    "name": "STARDUST SINFONIE",
+    "sdgs": [
+      4,
+      9,
+      13
+    ],
+    "latitude": 52.5014855797093,
+    "longitude": 13.3546750649975
+  },
+  {
+    "id": "01638203-062a-42c9-8270-e7cb43cc36c7",
+    "name": "Sheltersuit – Unterstützung für obdachlose Menschen",
+    "sdgs": [
+      1,
+      3,
+      10,
+      17
+    ],
+    "latitude": 52.53375690000001,
+    "longitude": 13.1965464
+  },
+  {
+    "id": "0408e459-6f48-4706-9be5-3f860ddff355",
+    "name": "Raumkoordinationsstelle des Landesmusikrats Berlin",
+    "sdgs": [
+      1,
+      4,
+      5,
+      17
+    ],
+    "latitude": 52.4767541,
+    "longitude": 13.4395995
+  },
+  {
+    "id": "045f8dcd-f349-478f-82b8-45e60b6c1bff",
+    "name": "Tiny Forests – Miniwälder",
+    "sdgs": [
+      3,
+      4,
+      11,
+      13,
+      15
+    ],
+    "latitude": 52.4880248,
+    "longitude": 13.4605024
+  },
+  {
+    "id": "07272d42-1ab2-48a6-bf88-a1a6ccf6c7c5",
+    "name": "Inklusive E-Bike Tour Friedrichshain-Kreuzberg",
+    "sdgs": [
+      4,
+      9,
+      11,
+      12,
+      15,
+      17
+    ],
+    "latitude": 52.5020576,
+    "longitude": 13.4428975
+  },
+  {
+    "id": "07e144ee-2163-4f66-b599-1234504344ff",
+    "name": "Musikalische Stolpersteine ",
+    "sdgs": [
+      1,
+      4,
+      10,
+      11,
+      16,
+      17
+    ],
+    "latitude": 52.53660499999999,
+    "longitude": 13.3969413
+  },
+  {
+    "id": "0aa5e44d-2f3b-4256-be0f-9f533b440aa6",
+    "name": "Generationenhaus Holländergarten – Grüne Energie statt fossiler Brennstoffe ",
+    "sdgs": [
+      3,
+      7,
+      11,
+      13
+    ],
+    "latitude": 52.4807119,
+    "longitude": 13.356185
+  },
+  {
+    "id": "0c3deb2a-5263-461e-b969-9874701043ec",
+    "name": "Balu – Adopt a pet",
+    "sdgs": [
+      15,
+      17
+    ],
+    "latitude": 52.53111699999999,
+    "longitude": 13.4064462
+  },
+  {
+    "id": "0ee2c87c-7ba9-4cc1-9952-81be6d97ffd2",
+    "name": "GRÜN-BLAUER Campus HTW Berlin",
+    "sdgs": [
+      4,
+      11,
+      13,
+      15,
+      17
+    ],
+    "latitude": 52.45756739999999,
+    "longitude": 13.5277713
+  },
+  {
+    "id": "0faff4b0-f540-47fb-8d28-841252206234",
+    "name": "KlimaWerkstatt Spandau",
+    "sdgs": [
+      7,
+      11,
+      12,
+      13,
+      17
+    ],
+    "latitude": 52.53767370000001,
+    "longitude": 13.205469
+  },
+  {
+    "id": "0ffa66bd-e482-459d-9a0c-ec693f14ac6d",
+    "name": "Lebensmittel retten und armutsbetroffene Menschen unterstützen - Die Berliner Tafel",
+    "sdgs": [
+      1,
+      2,
+      3,
+      4,
+      10,
+      11,
+      12,
+      13
+    ],
+    "latitude": 52.533865,
+    "longitude": 13.3291075
+  },
+  {
+    "id": "1050f4cb-1370-4566-a6e5-6efce0499641",
+    "name": "Berlin wetterfest machen mit dem BaumEntscheid ",
+    "sdgs": [
+      3,
+      6,
+      11,
+      13,
+      15
+    ],
+    "latitude": 52.5443326,
+    "longitude": 13.3727988
+  },
+  {
+    "id": "14bea634-99e6-4580-91fe-60c4cc8f2e2c",
+    "name": "Zero-Waste-Agentur tritt an für Null Verschwendung und Nachhaltigkeit in Berlin",
+    "sdgs": [
+      3,
+      4,
+      11,
+      12,
+      13,
+      17
+    ],
+    "latitude": 52.4692916,
+    "longitude": 13.3797998
+  },
+  {
+    "id": "16aa4e9d-49d0-4d93-beaf-285bc3412859",
+    "name": "LAUNDROMAT – erster adidas Konzept-Store mit progressiven Retail-Design ",
+    "sdgs": [
+      8,
+      10,
+      11,
+      12
+    ],
+    "latitude": 52.547188,
+    "longitude": 13.4173835
+  },
+  {
+    "id": "182381b0-79ec-4945-b003-683b53b10030",
+    "name": "NIRGENDWO Umweltbildungs- & Kulturort im Wriezener Park",
+    "sdgs": [
+      3,
+      4,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "latitude": 52.510334,
+    "longitude": 13.4443857
+  },
+  {
+    "id": "1bf81d0a-b671-4c7b-8af5-61cf036c87ed",
+    "name": "regioloop – Papier von hier ",
+    "sdgs": [
+      12
+    ],
+    "latitude": 52.53275989999999,
+    "longitude": 13.4269613
+  },
+  {
+    "id": "203e0609-5cb9-451d-98a8-54bca37ad414",
+    "name": "100.000 Regenwasser-Tankstellen für die \"essbare Schwammstadt\"",
+    "sdgs": [
+      3,
+      11,
+      13
+    ],
+    "latitude": 52.51581299999999,
+    "longitude": 13.4103926
+  },
+  {
+    "id": "24dc4132-f717-4e7c-9acd-f987b5b1e20d",
+    "name": "FARADGANG BERLIN E.V. ",
+    "sdgs": [
+      5,
+      10,
+      11,
+      12
+    ],
+    "latitude": 52.4689652,
+    "longitude": 13.4316186
+  },
+  {
+    "id": "290e7111-952c-496d-8721-bd94872c8bbb",
+    "name": "Berlin Center for Gene and Cell Therapies",
+    "sdgs": [
+      3,
+      4,
+      9
+    ],
+    "latitude": 52.5403516,
+    "longitude": 13.3456124
+  },
+  {
+    "id": "2a4c829a-c2f2-480b-b288-a9a0f838d341",
+    "name": "Auftakt Berlin",
+    "sdgs": [
+      1,
+      4,
+      5,
+      17
+    ],
+    "latitude": 52.4882624,
+    "longitude": 13.3461103
+  },
+  {
+    "id": "2f3d5494-30d2-4f75-a876-26b5bb810e07",
+    "name": "FC Internationale Berlin – der erste Amateurverein mit Nachhaltigkeitszertifikat",
+    "sdgs": [
+      3,
+      4,
+      10,
+      12,
+      13,
+      17
+    ],
+    "latitude": 52.4759524,
+    "longitude": 13.3560026
+  },
+  {
+    "id": "30234a4e-a72a-4619-b131-f215970c9ae3",
+    "name": "Pionierin der solarelektrischen Schifffahrt – Die Solarwaterworld AG: Umweltschutz als Unternehmensgrundlage",
+    "sdgs": [
+      6,
+      7,
+      9,
+      11,
+      13
+    ],
+    "latitude": 52.4996372,
+    "longitude": 13.4483117
+  },
+  {
+    "id": "30410715-40f6-4456-a977-3f0b9d910a74",
+    "name": "Alterocentric Impact Promoter Score",
+    "sdgs": [
+      8
+    ],
+    "latitude": 52.5544771,
+    "longitude": 13.4141326
+  },
+  {
+    "id": "306d6933-5bc0-4c75-917b-9d4657885ae9",
+    "name": "Barrierefreiheit digital mit everGuide",
+    "sdgs": [
+      9,
+      10
+    ],
+    "latitude": 52.52593086261824,
+    "longitude": 13.314176320285867
+  },
+  {
+    "id": "32f88740-4740-4494-8794-707cfb8d1259",
+    "name": "Berliner Tourismus – gewappnet für die Herausforderungen der Zukunft",
+    "sdgs": [
+      9,
+      11,
+      13,
+      17
+    ],
+    "latitude": 52.50099609999999,
+    "longitude": 13.3744413
+  },
+  {
+    "id": "3364a0a8-31f3-4cdc-b6f6-d76ffda96925",
+    "name": "Projekt in Pankow, Eldenaer4Zero",
+    "sdgs": [
+      7,
+      9,
+      11,
+      13
+    ],
+    "latitude": 52.519851,
+    "longitude": 13.4629638
+  },
+  {
+    "id": "38f7c67e-12a9-4c95-90b1-5cde83bfd322",
+    "name": "Zukunft findet Stadt. Hochschulnetzwerk für ein resilientes Berlin",
+    "sdgs": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      17
+    ],
+    "latitude": 52.4929881,
+    "longitude": 13.5255146
+  },
+  {
+    "id": "3fbf4144-bcb6-438c-95c7-df217d5cfde7",
+    "name": "Impact Hub Berlin – Modellprojekt für zirkuläre Architektur und nachhaltigen Betrieb",
+    "sdgs": [
+      3,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      17
+    ],
+    "latitude": 52.4793304,
+    "longitude": 13.4321258
+  },
+  {
+    "id": "4185c689-c153-4de7-9614-516e0b09c6af",
+    "name": "IDG Business Hub Berlin",
+    "sdgs": [
+      3,
+      4,
+      5,
+      8,
+      17
+    ],
+    "latitude": 52.5423566,
+    "longitude": 13.4151213
+  },
+  {
+    "id": "497e8122-5db8-413d-b370-3708c5b66a9e",
+    "name": "C2C LAB – Education. Inspiration. Innovation. ",
+    "sdgs": [
+      4,
+      7,
+      8,
+      9,
+      11,
+      12,
+      17
+    ],
+    "latitude": 52.52767599999999,
+    "longitude": 13.451142
+  },
+  {
+    "id": "4af0b4b8-5b5d-4ee4-bb2d-1fa351c49f7e",
+    "name": "Labor Tempelhof – mit C2C Veranstaltungsbranche und Gesellschaft transformieren",
+    "sdgs": [
+      6,
+      7,
+      8,
+      9,
+      12,
+      13,
+      17
+    ],
+    "latitude": 52.5277699,
+    "longitude": 13.4512041
+  },
+  {
+    "id": "4c6e731f-4042-4214-ba85-1fcca5969475",
+    "name": "FC Viktoria Berlin – Deutschlands spannendes Fußballprojekt",
+    "sdgs": [
+      3,
+      4,
+      5,
+      8,
+      10
+    ],
+    "latitude": 52.436764,
+    "longitude": 13.3217718
+  },
+  {
+    "id": "4e8e8202-0df6-46b2-bf1d-8d3fb24d1dc0",
+    "name": "Ein Ort für alle – Barrierefreiheit im Strandbad Plötzensee ",
+    "sdgs": [
+      3,
+      4,
+      10,
+      17
+    ],
+    "latitude": 52.5433852,
+    "longitude": 13.3290023
+  },
+  {
+    "id": "50c3913f-f923-405c-93d4-3e256e857851",
+    "name": "CARL BECHSTEIN CAMPUS",
+    "sdgs": [
+      1,
+      4,
+      11,
+      17
+    ],
+    "latitude": 52.5289188,
+    "longitude": 13.3695713
+  },
+  {
+    "id": "510118ef-c532-4078-bcdd-e053116f4e91",
+    "name": "Dendropharm - Schmerztherapie ohne Suchtgefahr",
+    "sdgs": [
+      1,
+      3,
+      4,
+      11,
+      12,
+      17
+    ],
+    "latitude": 52.4361892,
+    "longitude": 13.3683216
+  },
+  {
+    "id": "524b90b1-e149-422e-947b-9aed6169f20b",
+    "name": "QuerKlang",
+    "sdgs": [
+      4,
+      16
+    ],
+    "latitude": 52.4882947,
+    "longitude": 13.3621088
+  },
+  {
+    "id": "54496a6d-7262-4695-b92d-0b9a9671b2a8",
+    "name": "Gieß den Kiez",
+    "sdgs": [
+      3,
+      6,
+      11,
+      13,
+      15
+    ],
+    "latitude": 52.4886322,
+    "longitude": 13.3427899
+  },
+  {
+    "id": "5943cbb0-96fb-4547-a387-a31189bc0e13",
+    "name": "PaketConcierge ",
+    "sdgs": [
+      11
+    ],
+    "latitude": 52.5125971,
+    "longitude": 13.3996664
+  },
+  {
+    "id": "5ccb0376-ac4c-4c31-b47e-5f5cec48b8c4",
+    "name": "Acker – Mehr Wertschätzung für Natur und Lebensmittel",
+    "sdgs": [
+      2,
+      3,
+      4,
+      11,
+      12,
+      13,
+      15
+    ],
+    "latitude": 52.4669474,
+    "longitude": 13.36592
+  },
+  {
+    "id": "5e46ec21-01ab-47cc-bc7c-f65c5d69aa5b",
+    "name": "Nashorn Pagode - Zoo Berlin",
+    "sdgs": [
+      4,
+      13,
+      17
+    ],
+    "latitude": 52.50692009999999,
+    "longitude": 13.3342637
+  },
+  {
+    "id": "5f6dec86-e25c-497d-90bf-7d426fddc4e8",
+    "name": "KI-gesteuerte kommerzielle urbane Lebensmittelproduktion mit hexafarms",
+    "sdgs": [
+      2,
+      3,
+      9,
+      11,
+      13
+    ],
+    "latitude": 52.5265278,
+    "longitude": 13.3874635
+  },
+  {
+    "id": "5f9dc2e4-c1b1-43d6-8e0a-650a308597b7",
+    "name": "Nachhaltige Veranstaltungen mit VATERBLUT",
+    "sdgs": [
+      3,
+      6,
+      7,
+      12,
+      13,
+      14,
+      15,
+      17
+    ],
+    "latitude": 52.4389726,
+    "longitude": 13.3691157
+  },
+  {
+    "id": "61a65bb1-4216-4398-8b44-bd5d68a3a857",
+    "name": ".GUT Am Flughafen 1",
+    "sdgs": [
+      7,
+      11
+    ],
+    "latitude": 52.5518718,
+    "longitude": 13.2863428
+  },
+  {
+    "id": "63cb8fcd-c471-442a-856a-6d539f7f6b5a",
+    "name": "Berlin Breath Walks",
+    "sdgs": [
+      1,
+      3,
+      11,
+      15
+    ],
+    "latitude": 52.4591769,
+    "longitude": 13.2936201
+  },
+  {
+    "id": "679c2688-4da6-4931-8105-7bf2d7a750ba",
+    "name": "Bewirtschaftung des Tauentzien-Mittelstreifens mit Gastro-Pavillons",
+    "sdgs": [
+      3,
+      9,
+      11
+    ],
+    "latitude": 52.505,
+    "longitude": 13.34031
+  },
+  {
+    "id": "6bf04a83-3006-44f4-adf6-fda848c4f4c8",
+    "name": "SpreeVision – Osthafen",
+    "sdgs": [
+      3,
+      6,
+      9,
+      10,
+      11,
+      14,
+      15,
+      16
+    ],
+    "latitude": 52.5008819,
+    "longitude": 13.4556685
+  },
+  {
+    "id": "6e9562b4-f105-4e1d-9922-7093ddf52c71",
+    "name": "youclub2030 – nachhaltige Projekte in Kinder- und Jugendfreizeiteinrichtungen ",
+    "sdgs": [
+      4,
+      9,
+      10,
+      13
+    ],
+    "latitude": 52.5188731,
+    "longitude": 13.3957884
+  },
+  {
+    "id": "6eda487f-f926-49e6-aaf3-ae755423d40c",
+    "name": "Hotel Continental – Art Space in Exile",
+    "sdgs": [
+      10,
+      17
+    ],
+    "latitude": 52.4871989,
+    "longitude": 13.4518768
+  },
+  {
+    "id": "7337b88e-e234-475d-b676-9d7959a22abd",
+    "name": "bARlinietta",
+    "sdgs": [
+      1,
+      4,
+      5,
+      11,
+      12,
+      17
+    ],
+    "latitude": 52.51000579999999,
+    "longitude": 13.3698366
+  },
+  {
+    "id": "742a5d10-dc9e-4d95-9f3f-4a1a0e3a0b01",
+    "name": " Dekarbonisierung 2030 – Die Flotte wächst, die Infrastruktur wächst mit",
+    "sdgs": [
+      7,
+      11
+    ],
+    "latitude": 52.5137394,
+    "longitude": 13.4226743
+  },
+  {
+    "id": "76927c3e-1e52-47e9-a4a1-747f96a2df1a",
+    "name": "Concular auf Rettungsmission",
+    "sdgs": [
+      9,
+      11,
+      12,
+      13
+    ],
+    "latitude": 52.4792213,
+    "longitude": 13.4322876
+  },
+  {
+    "id": "78a48a7e-7883-4e04-a366-78f32580378e",
+    "name": "Wirtschaft setzt Zeichen",
+    "sdgs": [
+      4,
+      8,
+      12,
+      13
+    ],
+    "latitude": 52.5067659,
+    "longitude": 13.3286276
+  },
+  {
+    "id": "7e371d09-ccd5-4ea9-b7ba-0d06bc90c1d4",
+    "name": "Berliner Spatzenretter ",
+    "sdgs": [
+      4,
+      11,
+      13,
+      15
+    ],
+    "latitude": 52.53465,
+    "longitude": 13.40881
+  },
+  {
+    "id": "8a3230b6-f099-4eaa-99c2-1503a3724acf",
+    "name": "Berliner Regenwasseragentur",
+    "sdgs": [
+      3,
+      6,
+      11,
+      13,
+      14,
+      15
+    ],
+    "latitude": 52.5156073,
+    "longitude": 13.4110709
+  },
+  {
+    "id": "8a5be6d0-73ef-4700-a69e-e757047dfcbc",
+    "name": "match.care",
+    "sdgs": [
+      3,
+      8,
+      17
+    ],
+    "latitude": 52.52683990000001,
+    "longitude": 13.3911985
+  },
+  {
+    "id": "8c64eb51-703e-4796-b198-6f77d8a1c018",
+    "name": "Rückenwind – Fahrräder für Geflüchtete",
+    "sdgs": [
+      3,
+      4,
+      8,
+      10,
+      11,
+      13,
+      17
+    ],
+    "latitude": 52.4898701,
+    "longitude": 13.42512
+  },
+  {
+    "id": "92ebbb70-847c-46af-8dc4-2af5c2ca75cf",
+    "name": "Der Holzmarkt Garten",
+    "sdgs": [
+      3,
+      6,
+      7,
+      9,
+      11,
+      12,
+      13,
+      15,
+      16
+    ],
+    "latitude": 52.5113137,
+    "longitude": 13.4268387
+  },
+  {
+    "id": "95a64fcf-78b4-42e9-b299-4752e96507fc",
+    "name": "Digitale Bildung für Alle",
+    "sdgs": [
+      4,
+      5,
+      10,
+      17
+    ],
+    "latitude": 52.5272928,
+    "longitude": 13.3968778
+  },
+  {
+    "id": "96b60a4a-092c-40a6-999a-a6e388f84d74",
+    "name": "Patenschaften auf Augenhöhe – mit und voneinander lernen ",
+    "sdgs": [
+      4,
+      5,
+      10
+    ],
+    "latitude": 52.5188731,
+    "longitude": 13.3957884
+  },
+  {
+    "id": "9ae8ce87-8b43-40be-a57a-8103d88dd931",
+    "name": "Fahrerlose und nachhaltige Magnetschwebebahn",
+    "sdgs": [
+      3,
+      7,
+      9,
+      11,
+      13
+    ],
+    "latitude": 52.5326301,
+    "longitude": 13.3963994
+  },
+  {
+    "id": "9dec104e-437f-43a5-97ba-1d09ce2394af",
+    "name": "Grün macht Schule",
+    "sdgs": [
+      3,
+      4,
+      11,
+      13,
+      15
+    ],
+    "latitude": 52.4293541,
+    "longitude": 13.4224174
+  },
+  {
+    "id": "9ebfc421-867f-4500-b3f4-b7d7a42ed260",
+    "name": "EUREF-Campus Berlin – Das Reallabor der Energiewende ",
+    "sdgs": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      17
+    ],
+    "latitude": 52.4804167,
+    "longitude": 13.3540866
+  },
+  {
+    "id": "9f7ef2e1-9862-4590-83f3-460372f146f7",
+    "name": "Carré Mobility – Die nachhaltige Mobilitätslösung für Wohnquartiere",
+    "sdgs": [
+      9,
+      10,
+      11,
+      13
+    ],
+    "latitude": 52.4996737,
+    "longitude": 13.3877699
+  },
+  {
+    "id": "a0b2dedf-94e3-434e-83e9-505bae328337",
+    "name": "Food Campus Berlin",
+    "sdgs": [
+      2,
+      9,
+      13,
+      17
+    ],
+    "latitude": 52.502916,
+    "longitude": 13.309018
+  },
+  {
+    "id": "a33d4981-430a-4c40-a2c2-5f52352b3297",
+    "name": "Kiezlabor des CityLAB",
+    "sdgs": [
+      4,
+      8,
+      10,
+      11,
+      12,
+      13,
+      17
+    ],
+    "latitude": 52.4837897,
+    "longitude": 13.3885075
+  },
+  {
+    "id": "a9406411-e9de-4fc2-98e2-d02a546acaaa",
+    "name": "Der erste Urban Mining Hub – Aus alt, bau neu!",
+    "sdgs": [
+      9,
+      11,
+      12,
+      13
+    ],
+    "latitude": 52.57915560000001,
+    "longitude": 13.3504164
+  },
+  {
+    "id": "a9b96449-248a-4bcb-9f4f-a86e91fd3c0e",
+    "name": "FELD – ein Ort für künstlerische Kommunikation, ein Ort für Alle",
+    "sdgs": [
+      3,
+      4,
+      10
+    ],
+    "latitude": 52.4932216,
+    "longitude": 13.3551673
+  },
+  {
+    "id": "ac0d07e3-ee10-421d-8256-534f0ae02c4b",
+    "name": "Initiative Rosi: Chemoambulanz in der Charité Berlin neu gedacht",
+    "sdgs": [
+      3,
+      4,
+      17
+    ],
+    "latitude": 52.5421805,
+    "longitude": 13.3433455
+  },
+  {
+    "id": "b0937289-c678-483a-b5b1-e7a155a8c63b",
+    "name": "Future Products (Medienproduktion)",
+    "sdgs": [
+      1,
+      3,
+      4,
+      5,
+      12,
+      13,
+      17
+    ],
+    "latitude": 52.4457135,
+    "longitude": 13.3411146
+  },
+  {
+    "id": "b2ca51d1-1ab7-4682-93c2-b6c0e917cfa2",
+    "name": "Pilotprojekt Reinigungsstreife - BVG",
+    "sdgs": [
+      12,
+      13,
+      17
+    ],
+    "latitude": 52.4743213,
+    "longitude": 13.4276562
+  },
+  {
+    "id": "b37e0a5c-1e7f-4b9a-a544-9afc2eb9ae3e",
+    "name": "Holzbau der extra Klasse mit BAUCON",
+    "sdgs": [
+      9,
+      11,
+      12,
+      13,
+      17
+    ],
+    "latitude": 52.5044446,
+    "longitude": 13.3326485
+  },
+  {
+    "id": "b3917967-3382-46cd-b2ce-c64dcee7ce17",
+    "name": "Die Macherei – ein innovatives und nachhaltiges Stadtquartier",
+    "sdgs": [
+      17
+    ],
+    "latitude": 52.5000279,
+    "longitude": 13.3847133
+  },
+  {
+    "id": "b46dd208-480c-4c1c-a11f-68292469d4d8",
+    "name": "PLANT A SEEED",
+    "sdgs": [
+      11,
+      12,
+      13,
+      17
+    ],
+    "latitude": 52.4620474,
+    "longitude": 13.5453831
+  },
+  {
+    "id": "b572ceab-38d7-4e5c-95b2-8faa649903b2",
+    "name": "Multifunktionale Moos-Module: Green City Solutions",
+    "sdgs": [
+      3,
+      11,
+      13
+    ],
+    "latitude": 52.45777389999999,
+    "longitude": 13.5784548
+  },
+  {
+    "id": "b923c534-1851-4144-8f85-a8b52e01c405",
+    "name": "ZLB in die Friedrichstraße – Eine Chance für Berlin ",
+    "sdgs": [
+      4,
+      10,
+      11
+    ],
+    "latitude": 52.4965193,
+    "longitude": 13.392373
+  },
+  {
+    "id": "bc50dbb4-7d34-4eb5-8a8a-3a21280c8a7c",
+    "name": "Berlin Buch als Grüne und Nachhaltige Gesundheitsstadt sowie Zukunftsort für eine Humane Wissensgesellschaft",
+    "sdgs": [
+      3,
+      4,
+      7,
+      8,
+      11,
+      12,
+      13,
+      15,
+      17
+    ],
+    "latitude": 52.62456539999999,
+    "longitude": 13.4996254
+  },
+  {
+    "id": "bc8d395d-d6f5-42e3-aba1-d37ebde21190",
+    "name": "ReDI School of Digital Integration ",
+    "sdgs": [
+      4,
+      5,
+      8,
+      10
+    ],
+    "latitude": 52.5303885,
+    "longitude": 13.4117582
+  },
+  {
+    "id": "bce6e666-b6f5-452b-879b-0e0afc57ccc9",
+    "name": "Werner-von-Siemens Centre for Industry and Science",
+    "sdgs": [
+      3,
+      4,
+      8,
+      9,
+      11,
+      13,
+      17
+    ],
+    "latitude": 52.53613790000001,
+    "longitude": 13.2650356
+  },
+  {
+    "id": "c3b90e4f-d143-4d30-8059-f581f719c90a",
+    "name": "World Cleanup Day – gemeinsam mit den Wirtschaftsjunioren",
+    "sdgs": [
+      4,
+      11,
+      13,
+      15
+    ],
+    "latitude": 52.5067659,
+    "longitude": 13.3286276
+  },
+  {
+    "id": "c417dcf1-f0b4-4bb4-88b5-223dbbf8ec9b",
+    "name": "M.ICC – MOBILITY HUB BERLIN",
+    "sdgs": [
+      4,
+      9,
+      11,
+      17
+    ],
+    "latitude": 52.5326301,
+    "longitude": 13.3963994
+  },
+  {
+    "id": "c7b67cce-fa64-473f-b967-51328e46cddc",
+    "name": "CO2 in Abbruchbeton dauerhaft speichern – erste Anlage Europas in Berlin",
+    "sdgs": [
+      9,
+      11,
+      13
+    ],
+    "latitude": 52.5446501,
+    "longitude": 13.5646433
+  },
+  {
+    "id": "c9c5a276-84ee-4a18-b491-2762fe0de8cd",
+    "name": "FLUSS BAD BERLIN",
+    "sdgs": [
+      6,
+      11,
+      13,
+      14
+    ],
+    "latitude": 52.51992179999999,
+    "longitude": 13.3970859
+  },
+  {
+    "id": "cba75c3b-b62c-422d-b1b1-9f212e8a8f79",
+    "name": "Projekt Antonia – Solar und Geothermie sorgen für grüne Energie",
+    "sdgs": [
+      3,
+      7,
+      11,
+      13
+    ],
+    "latitude": 52.4807119,
+    "longitude": 13.356185
+  },
+  {
+    "id": "cd931cba-e88f-4334-84d1-d1408c304d04",
+    "name": "App für fLotte - freie Lastenräder in Berlin nun auch digital ausleihen",
+    "sdgs": [
+      3,
+      13,
+      15,
+      17
+    ],
+    "latitude": 52.4868878,
+    "longitude": 13.3930146
+  },
+  {
+    "id": "cde40eee-8e85-4680-8436-e13ce786bc57",
+    "name": "Teach Tomorrow",
+    "sdgs": [
+      1,
+      4,
+      5,
+      6,
+      7,
+      11,
+      13,
+      17
+    ],
+    "latitude": 52.5242479,
+    "longitude": 13.4058121
+  },
+  {
+    "id": "d206484f-4192-49d5-bf4a-eab06fd9085e",
+    "name": "Digitale Mobilitätsdienste für Radfahrende mit KIS’M",
+    "sdgs": [
+      9,
+      11,
+      13
+    ],
+    "latitude": 52.52593086261824,
+    "longitude": 13.314176320285867
+  },
+  {
+    "id": "d58f7f7c-2786-47ec-8538-9bc29b08157e",
+    "name": "Pakettransport per Solarschiff auf der Spree ",
+    "sdgs": [
+      6,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17
+    ],
+    "latitude": 52.52024249999999,
+    "longitude": 13.2076693
+  },
+  {
+    "id": "d87824d9-55f3-45c0-acaf-9b8d7ffedd73",
+    "name": "Hitzehilfe – Notunterkunft für obdachlose Menschen",
+    "sdgs": [
+      1,
+      3,
+      13,
+      15,
+      17
+    ],
+    "latitude": 52.4994463,
+    "longitude": 13.3590956
+  },
+  {
+    "id": "d8b3601c-8374-435f-a750-e20f10d427f6",
+    "name": "Europe Rings For Peace",
+    "sdgs": [
+      4,
+      16,
+      17
+    ],
+    "latitude": 52.5159214,
+    "longitude": 13.3946271
+  },
+  {
+    "id": "df7a7aa6-6617-4b9d-965c-eee152b83fd8",
+    "name": "Kantine Zukunft – Kantine, neu gedacht",
+    "sdgs": [
+      2,
+      3,
+      4,
+      10,
+      11,
+      12,
+      13
+    ],
+    "latitude": 52.5021335,
+    "longitude": 13.4316207
+  },
+  {
+    "id": "e1a02d79-084c-4b7b-89b9-444095911bbd",
+    "name": "Charité Competence Center for Traditional and Integrative Medicine (CCCTIM)",
+    "sdgs": [
+      3,
+      9,
+      12,
+      17
+    ],
+    "latitude": 52.54194949999999,
+    "longitude": 13.3430623
+  },
+  {
+    "id": "e43bd8d4-740a-4ef4-be59-ee1f1eb936de",
+    "name": "Siemensstadt Square – ein Zukunftsort digital real",
+    "sdgs": [
+      3,
+      4,
+      7,
+      8,
+      9,
+      11
+    ],
+    "latitude": 52.5367916,
+    "longitude": 13.2648441
+  },
+  {
+    "id": "e43d299b-5ecc-41b0-8240-b029f7ec26c0",
+    "name": "Quartiermeister – die erste gemeinwohlbilanzierte Biermarke Deutschlands",
+    "sdgs": [
+      8,
+      10,
+      11,
+      12,
+      16,
+      17
+    ],
+    "latitude": 52.54107,
+    "longitude": 13.41637
+  },
+  {
+    "id": "e6392979-5510-4b62-bf52-5dff860908e1",
+    "name": "Lost Film – gemeinnützige Produktionsfirma",
+    "sdgs": [
+      4,
+      5,
+      8,
+      10,
+      13
+    ],
+    "latitude": 52.52000659999999,
+    "longitude": 13.404954
+  },
+  {
+    "id": "e9ba8a86-d240-482a-ab61-720031053ac2",
+    "name": "Freiraum in der Box – Ein Reallabor für zukunftsfähiges Bauen und Arbeiten ",
+    "sdgs": [
+      11
+    ],
+    "latitude": 52.51191720000001,
+    "longitude": 13.4624258
+  },
+  {
+    "id": "edd1fda7-af57-469d-8b6f-66c32cbc8d96",
+    "name": "Friedensfahrt 4.0",
+    "sdgs": [
+      1,
+      3,
+      12,
+      13,
+      15,
+      17
+    ],
+    "latitude": 52.54154440958846,
+    "longitude": 13.499988433374856
+  },
+  {
+    "id": "f2cda763-4b25-4ba3-b161-a8b55182985b",
+    "name": "eco-projects.global – das gemeinnützige Abfall-Sammel- und Recyclingsystem",
+    "sdgs": [
+      12,
+      13,
+      17
+    ],
+    "latitude": 52.4559795,
+    "longitude": 13.5008325
+  },
+  {
+    "id": "f368f6c5-814c-4c08-971f-223fe7a3dc46",
+    "name": "youstartN – Förderung nachhaltiger Gründungsideen junger Menschen ",
+    "sdgs": [
+      4,
+      9,
+      10,
+      13,
+      17
+    ],
+    "latitude": 52.5188731,
+    "longitude": 13.3957884
+  },
+  {
+    "id": "f97d1f60-4131-4294-bfcb-fedda5b48e17",
+    "name": "Jelbi räumt auf",
+    "sdgs": [
+      9,
+      11,
+      13,
+      17
+    ],
+    "latitude": 52.53375690000001,
+    "longitude": 13.1965464
+  },
+  {
+    "id": "fab50950-7b92-4363-88c3-db7b0e7b531e",
+    "name": "Neue Wege in der Wiederverwendung: Gebrauchtwarenkaufhaus NochMall ",
+    "sdgs": [
+      9,
+      11,
+      12,
+      13
+    ],
+    "latitude": 52.5684249,
+    "longitude": 13.3281831
+  },
+  {
+    "id": "fab6134f-7e2f-4e98-8229-32b10bfbb1f8",
+    "name": "Ute Oldenburgs „Balkonkraftwerk“",
+    "sdgs": [
+      7,
+      11,
+      12,
+      13
+    ],
+    "latitude": 52.5178188,
+    "longitude": 13.3416307
+  },
+  {
+    "id": "fd4811e5-b89d-44e0-90f2-8350ee4615ab",
+    "name": "Radbahn Berlin",
+    "sdgs": [
+      9,
+      11
+    ],
+    "latitude": 52.49773012892416,
+    "longitude": 13.39086265133812
   }
 ]

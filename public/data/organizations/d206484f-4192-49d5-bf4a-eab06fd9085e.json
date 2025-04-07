@@ -1,0 +1,14 @@
+{
+  "id": "d206484f-4192-49d5-bf4a-eab06fd9085e",
+  "name": "Digitale Mobilitätsdienste für Radfahrende mit KIS’M",
+  "cover_image_id": "platform/organizations/covers/u4ss8geawnb6vrwynhx3",
+  "domain": "fokus.fraunhofer.de",
+  "homepage": "https://www.fokus.fraunhofer.de/de/asct/projekte/kism-projekt",
+  "description": "Fraunhofer FOKUS setzt in KIS’M digitale Mobilitätsdienste für Radfahrerende um, beispielsweise eine Grüne-Welle-Assistenz, um mehr Komfort und Sicherheit für alle Verkehrsteilnehmende zu ermöglichen. Zentral für solche Services ist eine genaue Ortung und eine stets aktuelle digitale Straßenkarte. Um dies für ganz Berlin zu erreichen, unterstützt Fraunhofer FOKUS die Stadt Berlin bei der (teil-)automatisierten Aktualisierung der digitalen Karte. Zudem integriert Fraunhofer FOKUS teleoperiertes Fahren für automatisierte People-Mover für eine schnelle Einführung auf der letzten Meile insbesondere am Stadtrand.\n\nAuf dem Gelände des Innovationscampus »Berlin TXL – Urban Tech Republic« (UTR) des ehemaligen Flughafens Tegel startete 2022 das Kooperationsprojekt KIS’M unter Federführung der Senatsverwaltung für Umwelt, Mobilität, Verbraucher- und Klimaschutz (SenUMVK) zur Erprobung von automatisierter und vernetzter Mobilität. ",
+  "street_address": "Kaiserin-Augusta-Allee 31, 10589 Berlin",
+  "sdgs": [
+    9,
+    11,
+    13
+  ]
+}

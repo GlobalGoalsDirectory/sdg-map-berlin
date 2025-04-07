@@ -1,0 +1,11 @@
+{
+  "id": "fd4811e5-b89d-44e0-90f2-8350ee4615ab",
+  "name": "Radbahn Berlin",
+  "cover_image_id": "platform/organizations/covers/ov3scnq8ygbgzkayqlwo",
+  "description": "Das Radbahn-Konzept ist eine stadträumliche Entwicklung mit Fahrradinfrastruktur unter und entlang des weitestgehend vergessenen Raumes des denkmalgeschützten Hochbahnviadukts der Berliner U-Bahn-Linie 1.\n\nDie Vision der Radbahn entwickelte sich 2014 ausgehend von der Idee, dem weitgehend vergessenen Raum unter dem denkmalgeschützten Hochbahn-Viadukt der Berliner U-Bahn-Linie U1 neues Leben einzuhauchen. Dieser Raum soll vor dem Hintergrund dringlicher städtischer Herausforderungen wie der Verkehrswende und nachhaltiger Stadtentwicklung neu erleb- und buchstäblich erfahrbar gemacht werden.\n\nGeschützt vor Wind und Wetter soll ein circa neun Kilometer langer Radweg teils unter, teils entlang der U-Bahn-Linie, vom Bahnhof Zoo im Westen der Stadt bis zur Oberbaumbrücke im Osten der Stadt führen. Hier können Groß und Klein sicher – und größtenteils getrennt vom restlichen Verkehr – durch drei Berliner Bezirke rollen und deren Charakter erkunden. Die Radbahn ist dabei nicht „nur“ ein Radweg, sondern ein vielfach erfahrbarer Stadtraum, der die unterschiedlichen Bedarfe vieler Bürger:innen adressiert.",
+  "street_address": "Hallesches Ufer, 10963 Berlin",
+  "sdgs": [
+    9,
+    11
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "a33d4981-430a-4c40-a2c2-5f52352b3297",
+  "name": "Kiezlabor des CityLAB",
+  "cover_image_id": "platform/organizations/covers/tz8dwbarh61zpm77d4wj",
+  "domain": "citylab-berlin.org",
+  "homepage": "https://citylab-berlin.org/de/projects/kiezlabor/",
+  "description": "Das Kiezlabor des CityLAB in Berlin ist ein innovatives Projekt, das als energieautarkes Tiny House in einem umgebauten Schiffscontainer konzipiert wurde. Es dient als offener Raum für die Gemeinschaft und bietet vielfältige Nutzungsmöglichkeiten wie Zukunftswerkstätten, Workshops, interaktive Ausstellungen und Netzwerktreffen.\nDas Kiezlabor richtet sich an alle Bürger:innen, unabhängig von Alter oder digitaler Affinität, und lädt dazu ein, sich mit den Herausforderungen der Gegenwart auseinanderzusetzen und nachhaltige Zukunftsvisionen zu entwickeln. Das Kiezlabor ist mobil und bringt Wissen sowie Kompetenzen zu den Bürger:innen und der lokalen Verwaltung an verschiedenen Standorten in Berlin. Es verfolgt einen partizipativen Ansatz, der es lokalen Akteur:innen ermöglicht, selbstständig Projekte in ihren Bezirken umzusetzen.\n\nZiel ist es, die digitale Transformation Berlins hin zu einer nachhaltigen Smart City zu unterstützen und eine breite Beteiligung der Stadtgesellschaft zu fördern.\nDas Projekt ist Teil der Strategie „Gemeinsam Digital: Berlin“ und wird von der Technologiestiftung Berlin umgesetzt.",
+  "street_address": "Platz d. Luftbrücke 4, 12101 Berlin, Germany",
+  "sdgs": [
+    4,
+    8,
+    10,
+    11,
+    12,
+    13,
+    17
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "54496a6d-7262-4695-b92d-0b9a9671b2a8",
+  "name": "Gieß den Kiez",
+  "cover_image_id": "platform/organizations/covers/mvsmeskimzzdhkaaxevp",
+  "domain": "giessdenkiez.de",
+  "homepage": "https://www.giessdenkiez.de/",
+  "description": "Das Projekt Gieß den Kiez unterstützt die Stadtverwaltung sowie engagierte Bürger:innen bei der Koordinierung der Bewässerung von Berliner Stadtbäumen. Die kartenbasierte Webanwendung erfreut sich einer wachsenden ehrenamtlichen Community und wird seit Mai 2020 vom CityLAB Berlin – dem Innovationslabor der Hauptstadt – betreut. Das CityLAB ist ein Projekt der Technologiestiftung Berlin und wird von der Senatskanzlei gefördert. Als interaktive Karte bildet Gieß den Kiez derzeit über 830.000 Straßen- und Grünanlagenbäume Berlins (Stand November 2023) ab. Bürger:innen können sich über die Bäume in der Nachbarschaft informieren, eintragen, wann sie wie viel gegossen haben und auf Gieß den Kiez Patenschaften für Bäume übernehmen. ",
+  "street_address": "Grunewaldstraße 61-62, 10825 Berlin, Germany",
+  "sdgs": [
+    3,
+    6,
+    11,
+    13,
+    15
+  ]
+}

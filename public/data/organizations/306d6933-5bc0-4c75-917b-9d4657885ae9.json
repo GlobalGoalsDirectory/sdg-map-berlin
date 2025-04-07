@@ -1,0 +1,13 @@
+{
+  "id": "306d6933-5bc0-4c75-917b-9d4657885ae9",
+  "name": "Barrierefreiheit digital mit everGuide",
+  "cover_image_id": "platform/organizations/covers/yh4hz79p3yoyml9kpwkk",
+  "domain": "fokus.fraunhofer.de",
+  "homepage": "https://www.fokus.fraunhofer.de/go/indoor-navigation",
+  "description": "Barrierefreiheit innerhalb von Gebäuden – sei es im Krankenhaus, Bahnhof, Flughafen, einer Behörde, in einem Einkaufszentrum oder in einem großen Firmenkomplex – ist Teil der Global Goals. Mit der hochpräzisen Indoor-Navigation vom Fraunhofer-Institut FOKUS wird dies allen Menschen – egal ob mit oder ohne Sehbeeinträchtigungen – auf dem Smartphone ermöglicht. Die herkömmliche GPS-basierte Navigation auf dem Smartphone, wie sie aus dem Straßenverkehr bekannt ist, funktioniert in regulären Gebäuden nicht. Hier hilft das digitale Indoor-Navigationssystem everGuide. Mit seiner hohen Genauigkeit bei Position und Blickrichtung führt es die Nutzerinnen und Nutzer sicher und zuverlässig ans Ziel und ist gleichzeitig günstig in Anschaffung und Wartung.\n\nDie am Fraunhofer FOKUS entwickelte und zum Patent angemeldete Lösung bietet eine Genauigkeit von unter einem Meter bei geringen Installations- und Wartungskosten. Sie ist so präzise, dass blinde Personen sicher geleitet werden können. Unser Indoor-Navigations-System funktioniert offline, d. h. ohne permanente Internet-Verbindung auf jedem modernen Smartphone und ist in allen App-Stores zum Download verfügbar.",
+  "street_address": "Kaiserin-Augusta-Allee 31, 10589 Berlin",
+  "sdgs": [
+    9,
+    10
+  ]
+}

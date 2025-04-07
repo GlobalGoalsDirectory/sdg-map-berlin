@@ -1,0 +1,18 @@
+{
+  "id": "bce6e666-b6f5-452b-879b-0e0afc57ccc9",
+  "name": "Werner-von-Siemens Centre for Industry and Science",
+  "cover_image_id": "platform/organizations/covers/wsxwxe4zeywzkbn7nwew",
+  "domain": "wvsc.berlin",
+  "homepage": "http://www.wvsc.berlin/",
+  "description": "Das WvSC ist ein gemeinnütziger Verein mit 35 Mitgliedern aus Industrie und Wissenschaft welches Menschen und Organisationen vernetzt, Forschung und vorwettbewerblichen Austausch ermöglicht und Menschen im Wandel der Arbeitswelt durch Weiterbildungsangebote qualifiziert.\n\nDas WvSC stellt sich den globalen Herausforderungen im Rahmen der industriellen Transformation durch Schaffung von Lösungen im produktionstechnischen – Mobilitäts- und Energiewandel die auf die politischen und gesellschaftlichen Ziele von Land, Bund und EU einzahlen.\n\nDas WvSC fungiert dabei als Enabler und Reallabor für die Industrielle Transformation.",
+  "street_address": "Rohrdamm 88, 13629 Berlin, Deutschland",
+  "sdgs": [
+    3,
+    4,
+    8,
+    9,
+    11,
+    13,
+    17
+  ]
+}

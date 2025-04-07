@@ -1,0 +1,18 @@
+{
+  "id": "8c64eb51-703e-4796-b198-6f77d8a1c018",
+  "name": "Rückenwind – Fahrräder für Geflüchtete",
+  "cover_image_id": "platform/organizations/covers/y97a8kd2v2nlad04loum",
+  "domain": "rueckenwind.berlin",
+  "homepage": "https://rueckenwind.berlin/",
+  "description": "Der gemeinnützige Verein „Rückenwind e.V“ unterstützt Menschen, die nach Berlin flüchten mussten, nachhaltig in ihrer Mobilität. Hierfür sammelt Rückenwind ausgediente Spendenfahrräder aus Berliner Kellern und Hinterhöfen und reparieren diese in ihrer ehrenamtlich betriebenen Werkstatt in Berlin Neukölln. Beim gemeinsamen Schrauben lernen sie sich kennen, überwinden Sprachbarrieren und Vorurteile, entwickeln neue Ideen und unterstützen sich gegenseitig. Rückenwind arbeitet mit zahlreichen sozialen Organisationen zusammen, damit die Hilfe da ankommt, wo sie am meisten benötigt wird und möglichst viele Menschen die Möglichkeit haben, sich selbstbestimmt, kostengünstig und gesund in unserer schönen Stadt fortzubewegen.",
+  "street_address": "Lenaustraße 3, 12047 Berlin, Deutschland",
+  "sdgs": [
+    3,
+    4,
+    8,
+    10,
+    11,
+    13,
+    17
+  ]
+}
