@@ -67,8 +67,6 @@ const IframeMapComponent = observer(
       filterStore.filterQuery
     );
 
-    console.log(organizations);
-
     const hasNoResults = organizations != null && organizations.length === 0;
 
     // When loading organizations is completed, always adjust the area in view
