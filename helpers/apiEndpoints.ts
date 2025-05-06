@@ -1,5 +1,5 @@
 export const getPublicOrganizationsGeodataEndpoint = (query?: string) =>
-  `/data/organizations/geodata.json`;
+  "https://christopher-j-m.github.io/gg-sdg-data/sdg_data.json";
 
 export const getPublicOrganizationsSearchEndpoint = (query: string) => {
   const queryString = new URLSearchParams({ query }).toString();
@@ -8,4 +8,4 @@ export const getPublicOrganizationsSearchEndpoint = (query: string) => {
 };
 
 export const getPublicOrganizationEndpoint = (id: string) =>
-  `/data/organizations/${id}.json`;
+  getPublicOrganizationsGeodataEndpoint();
