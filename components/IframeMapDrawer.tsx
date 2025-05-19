@@ -49,6 +49,7 @@ import cloudinary from "@/helpers/cloudinary";
 
 import type { Organization } from "@/types/Organization";
 import type { SdgNumber } from "@/types/SdgNumber";
+import { formatHomepage } from "@/helpers/formatHomepage";
 
 type IframeMapDrawerProps = {
   organizationId: string | null;
@@ -250,11 +251,11 @@ const DrawerContent = ({
             <Divider light />
             <Box paddingX={3} paddingY={2}>
               <Stack spacing={1}>
-                {organization.homepage && organization.domain && (
+                {organization.homepage && (
                   <OrganizationDetail
                     Icon={Earth}
-                    href={organization.homepage}
-                    label={organization.domain}
+                    href={formatHomepage(organization.homepage)}
+                    label={organization.homepage}
                   />
                 )}
                 {organization.facebook_handle && organization.facebook_url && (
