@@ -188,7 +188,7 @@ const IframeMapComponent = observer(
           showAiDisclaimer={showAiDisclaimer}
         />
         <MapBase
-          attributionPrefix="Powered by <a href='https://globalgoals.directory/' target='_blank' rel='noopener'>Global Goals Directory</a>"
+          attributionPrefix="Powered by <a href='https://globalgoalsberlin.de/' target='_blank' rel='noopener'>Global Goals Berlin</a>"
           onReady={iframeStore.setMap}
         >
           <MapSetInitialBounds
