@@ -19,8 +19,8 @@ export default function IframePage() {
   return (
     <IframeMapComponent
       showAiDisclaimer={false}
-      showSearch={false}
-      showFilters={false}
+      showSearch={true}
+      showFilters={true}
       emailAddressForInquiries={null}
     />
   );
